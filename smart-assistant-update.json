@@ -1,10 +1,10 @@
 {
-  "apkUrl": "https://github.com/madshban23-creator/ruya-tts-2026-/releases/download/smart-assistant-v1.3/smart-assistant-blind.apk",
+  "apkUrl": "https://github.com/madshban23-creator/ruya-tts-2026-/releases/download/smart-assistant-v1.4/smart-assistant-blind.apk",
   "app": "com.emad.smartassistant",
-  "notes": "حُدّث التطبيق ليعمل على إصدارات أندرويد الأحدث، فيزول تحذير أنه بُني لإصدار أقدم من أندرويد عند التثبيت على الهواتف الحديثة. قد يظهر مع ذلك فحص تطبيق غير معروف من حماية جوجل بلاي لأن التطبيق يُثبَّت من خارج المتجر، وهذا الفحص وحده لا يعني أن التطبيق ضار. وفي هذا الإصدار أيضًا منع الاتصال غير المشفر، وأيقونة متكيفة للهواتف الحديثة، وإصلاح مشاركة المقطع المحوّل من نص والتقاط صورة بكاميرا خارجية.",
-  "notesEn": "The app was updated for newer Android versions, removing the warning that it was built for an older Android version when installing on modern phones. Google Play Protect may still show an unknown-app check because the app is installed from outside the store; that check alone does not mean the app is harmful. This release also blocks unencrypted connections, adds an adaptive icon for modern phones, and fixes sharing converted text audio and taking a photo with an external camera app.",
-  "sha256": "6587de32b5c4dc349ff24a18aee76129f723f79de41be9bbcaeb770228ec8961",
-  "size": 28032297,
-  "versionCode": 4,
-  "versionName": "1.3"
+  "notes": "أُصلح التحديث التلقائي ليعمل عند أول فتح للتطبيق: صار التطبيق يتحقق وحده عند كل فتح وعند عودتك إليه، فإذا وُجد إصدار أحدث قال متوفر تحديث جديد وسأل هل تريد التحديث، ولو كان التحديث قد نُشر بعد تحقق سابق في اليوم نفسه. وإن غاب الإنترنت أو فشل التحقق أو كان التطبيق مشغولًا لحظة وصول النتيجة لم يضع الإعلان، بل أُعيدت المحاولة بهدوء أو سُلّم الإعلان عند زوال الانشغال أو العودة للتطبيق. الإعلان مرة واحدة لكل إصدار جديد، ولا تنزيل ولا تثبيت وحده أبدًا.",
+  "notesEn": "Automatic update checking now works when the app is first opened: the app checks by itself on every open and when you return to it, and if a newer version exists it says a new update is available and asks whether you want to update, even if the update was published after an earlier check the same day. If the internet is missing, the check fails, or the app is busy when the result arrives, the announcement is not lost; the check is quietly retried or the announcement is delivered when the app is free or you return to it. It announces once per new version and never downloads or installs by itself.",
+  "sha256": "8e9e47e8c6cf233dfa19dbf8bd11fd5efc533a12ee2958cc47d866b474134f6b",
+  "size": 28036393,
+  "versionCode": 5,
+  "versionName": "1.4"
 }
