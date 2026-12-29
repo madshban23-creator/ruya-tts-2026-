@@ -1,10 +1,10 @@
 {
-  "apkUrl": "https://github.com/madshban23-creator/ruya-tts-2026-/releases/download/smart-assistant-v1.2/smart-assistant-blind.apk",
+  "apkUrl": "https://github.com/madshban23-creator/ruya-tts-2026-/releases/download/smart-assistant-v1.3/smart-assistant-blind.apk",
   "app": "com.emad.smartassistant",
-  "notes": "صار التطبيق يقرأ كتب وورد القديمة بصيغة دوك من أقدم وورد: وورد دوس واحد فاصلة صفر من عام ألف وتسعمائة وثلاثة وثمانين إلى وورد دوس ستة، ووورد ويندوز واحد واثنين، ووورد ستة وخمسة وتسعين، ووورد سبعة وتسعين فأحدث، إضافة إلى دوكس وبي دي إف وإيبوب والنص. اختر كتاب دوك من قراءة الكتب أو مكتبة الكتب أو أرسله من مدير الملفات أو واتساب، فيُفتح ويُحفظ في المكتبة بموضعه ويُقرأ بالعربية والإنجليزية وغيرهما كما في الكتاب، وخلايا الجداول كل خلية في سطر، ويمكن تحويله وترجمته وقراءة حواشيه بعد متنه. الترويسات والتذييلات والتعليقات والصور والتنسيق وتخطيط الصفحات لا تنتقل، والمحمي بكلمة مرور لا يُفتح. وكتاب دوك من رابط داخل المحادثة الصوتية يُحوَّل إلى نص أو مقطع صوتي أيضًا.",
-  "notesEn": "The app now reads legacy Word DOC books from the oldest Word: Word for DOS 1.0 from 1983 through Word for DOS 6.0, Word for Windows 1 and 2, Word 6.0 and 95, and Word 97 and later, in addition to DOCX, PDF, EPUB, and text. Choose a DOC book from Book reading or the Book library, or send it from a file manager or WhatsApp; it opens, is saved in the library with its position, and is read in Arabic, English, and other languages as written, with each table cell on its own line. It can be converted and translated, and its footnotes are read after the main text. Headers, footers, comments, images, formatting, and page layout do not transfer; password-protected files do not open. A DOC book from a link inside the voice conversation can also be converted to text or audio.",
-  "sha256": "585aedb97164646fd56282370a927faf819d0594eb1487f4cff0e54dd8c4aac7",
-  "size": 28031885,
-  "versionCode": 3,
-  "versionName": "1.2"
+  "notes": "حُدّث التطبيق ليعمل على إصدارات أندرويد الأحدث، فيزول تحذير أنه بُني لإصدار أقدم من أندرويد عند التثبيت على الهواتف الحديثة. قد يظهر مع ذلك فحص تطبيق غير معروف من حماية جوجل بلاي لأن التطبيق يُثبَّت من خارج المتجر، وهذا الفحص وحده لا يعني أن التطبيق ضار. وفي هذا الإصدار أيضًا منع الاتصال غير المشفر، وأيقونة متكيفة للهواتف الحديثة، وإصلاح مشاركة المقطع المحوّل من نص والتقاط صورة بكاميرا خارجية.",
+  "notesEn": "The app was updated for newer Android versions, removing the warning that it was built for an older Android version when installing on modern phones. Google Play Protect may still show an unknown-app check because the app is installed from outside the store; that check alone does not mean the app is harmful. This release also blocks unencrypted connections, adds an adaptive icon for modern phones, and fixes sharing converted text audio and taking a photo with an external camera app.",
+  "sha256": "6587de32b5c4dc349ff24a18aee76129f723f79de41be9bbcaeb770228ec8961",
+  "size": 28032297,
+  "versionCode": 4,
+  "versionName": "1.3"
 }
