@@ -1,10 +1,10 @@
 {
-  "apkUrl": "https://github.com/madshban23-creator/ruya-tts-2026-/releases/download/smart-assistant-v1.4/smart-assistant-blind.apk",
+  "apkUrl": "https://github.com/madshban23-creator/ruya-tts-2026-/releases/download/smart-assistant-v1.5/smart-assistant-blind.apk",
   "app": "com.emad.smartassistant",
-  "notes": "أُصلح التحديث التلقائي ليعمل عند أول فتح للتطبيق: صار التطبيق يتحقق وحده عند كل فتح وعند عودتك إليه، فإذا وُجد إصدار أحدث قال متوفر تحديث جديد وسأل هل تريد التحديث، ولو كان التحديث قد نُشر بعد تحقق سابق في اليوم نفسه. وإن غاب الإنترنت أو فشل التحقق أو كان التطبيق مشغولًا لحظة وصول النتيجة لم يضع الإعلان، بل أُعيدت المحاولة بهدوء أو سُلّم الإعلان عند زوال الانشغال أو العودة للتطبيق. الإعلان مرة واحدة لكل إصدار جديد، ولا تنزيل ولا تثبيت وحده أبدًا.",
-  "notesEn": "Automatic update checking now works when the app is first opened: the app checks by itself on every open and when you return to it, and if a newer version exists it says a new update is available and asks whether you want to update, even if the update was published after an earlier check the same day. If the internet is missing, the check fails, or the app is busy when the result arrives, the announcement is not lost; the check is quietly retried or the announcement is delivered when the app is free or you return to it. It announces once per new version and never downloads or installs by itself.",
-  "sha256": "8e9e47e8c6cf233dfa19dbf8bd11fd5efc533a12ee2958cc47d866b474134f6b",
-  "size": 28036393,
-  "versionCode": 5,
-  "versionName": "1.4"
+  "notes": "صار تنزيل التحديث داخل التطبيق نفسه بعد ضغط نعم، تنزيل التحديث الجديد، فلا تحتاج إلى المتصفح ولا إلى البحث عن الملف المنزّل ولا انتظار فتح باستخدام. يعلن التطبيق بدء التنزيل وتقدمه كل عشرة بالمئة واكتماله، ويحفظ ما نزل وحالته إن خرجت منه أو أُغلق، فيستكمل من حيث توقف عند فتحه من جديد. وبعد اكتمال التنزيل يتحقق من حجم الملف وبصمته وحزمة التطبيق ورقم إصداره وتوقيعه، ثم يفتح مثبّت أندرويد مباشرة لتضغط تحديث أو تثبيت بنفسك. وإن احتاج الهاتف السماح بالتثبيت من هذا التطبيق فتح لك صفحة السماح وشرحها، ثم أكمل بعد رجوعك. لا تنزيل ولا تثبيت وحده أبدًا، ولا يُفتح المثبّت لملف ناقص أو مختلف.",
+  "notesEn": "Update downloading now happens inside the app after you press Yes, download the new update, so you no longer need the browser, searching for the downloaded file, or waiting for Open with. The app announces the start, progress every ten percent, and completion, and saves the partial file and its state if you leave or the app is closed, resuming where it stopped when reopened. After completion it verifies the file size, checksum, app package, version, and signing certificate, then opens the Android installer directly so you can press Update or Install yourself. If the phone needs permission to install from this app, it opens and explains that permission page and continues after you return. It never downloads or installs by itself, and never opens the installer for an incomplete or different file.",
+  "sha256": "cbc9e6f361fcdac6fbf125eb7088298ee4140282ff9d1bcb0484a676825881a3",
+  "size": 28048681,
+  "versionCode": 6,
+  "versionName": "1.5"
 }
