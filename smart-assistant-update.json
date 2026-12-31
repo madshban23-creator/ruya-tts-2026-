@@ -1,10 +1,10 @@
 {
   "app": "com.emad.smartassistant",
-  "versionCode": 36,
-  "versionName": "1.35",
-  "apkUrl": "https://github.com/madshban23-creator/ruya-tts-2026-/releases/download/smart-assistant-v1.35/smart-assistant-blind.apk",
-  "sha256": "6dba406894d23c28c171e431a352875ed09d4172a596925d01505b85bf0ac8e9",
+  "versionCode": 37,
+  "versionName": "1.36",
+  "apkUrl": "https://github.com/madshban23-creator/ruya-tts-2026-/releases/download/smart-assistant-v1.36/smart-assistant-blind.apk",
+  "sha256": "abf939e5d3419e7633ba0db74937d9346bdcb23fd353c43bd2e63b6d612a34d1",
   "size": 28233001,
-  "notes": "في 1.35 لا تقف قراءة الكتاب برسالة حصة ما دام مسار جيميناي رسمي متاحًا: ذاكرة مقاطع على الهاتف تُفحص قبل الحصة، ثم نموذجا تحويل النص إلى كلام المتاحان فعلًا، وحد السرعة المؤقت RPM يُعاد بعد مهلته ولا يُعلن انتهاء حصة اليوم، وعند انتهاء الحصة اليومية تنتقل القراءة تلقائيًا إلى جيميناي لايف بصوت المحادثة المختار بجلسة واحدة مستمرة تقرأ المقاطع حرفيًا ولا يتقدم الموضع إلا بعد سماع المقطع كله، وزر إيقاف القراءة يوقفها فورًا. لا ينتقل نص الكتاب لأصوات جوجل إلا باختيارك. إن انتهت حصص جيميناي كلها فعلًا أُعلن ذلك مع وقت التجدد بتوقيت مصر وحُفظ موضعك. يحتاج مسار لايف للكتاب إعادة نشر الوسيط المحدث؛ لم تُختبر 1.35 على هاتف عماد بعد.",
-  "notesEn": "Version 1.35 keeps book reading going while any official Gemini path is available: an on-device chunk cache is checked before quota, then the two actually available Gemini TTS models, temporary RPM rate limits are retried after their delay and are not announced as daily quota exhaustion, and when daily TTS quota ends reading automatically continues with Gemini Live in the chosen chat voice in one continuous session reading chunks literally, advancing position only after each chunk is fully heard; the stop button stops it immediately. Book text is not switched to Google voices unless you choose that. If all Gemini quotas truly end, that is announced with the reset time in Egypt time and your position is saved. Live book reading needs the updated proxy redeployed; 1.35 is not yet tested on Emad's phone."
+  "notes": "في 1.36 لا تقف المحادثة العادية أو المركبة إذا انتهت حصة بحث جوجل: يعيد الوسيط الطلب فورًا بلا أداة بحث ويرد عقل جيميناي مع إعلان صريح أن الرد بلا بحث ولا يخترع معلومة حالية أو رابطًا. حصة البحث مفرقة عن حصة النموذج وحد السرعة، ومدة قفل الفشل تطابق مدة الانتظار التي تصل التطبيق. يحتاج الإصلاح إعادة نشر الوسيط المحدث؛ لم تُختبر 1.36 على هاتف عماد بعد.",
+  "notesEn": "Version 1.36 keeps ordinary and voice chat working if Google Search quota ends: the proxy immediately retries without the search tool and Gemini replies with a clear no-search notice, without inventing current information or links. Search quota is distinguished from model quota and rate limits, and failure cooldown matches the retry wait sent to the app. This needs the updated proxy redeployed; 1.36 is not yet tested on Emad phone."
 }
