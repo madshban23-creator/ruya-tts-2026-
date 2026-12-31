@@ -1,10 +1,10 @@
 {
   "app": "com.emad.smartassistant",
-  "versionCode": 37,
-  "versionName": "1.36",
-  "apkUrl": "https://github.com/madshban23-creator/ruya-tts-2026-/releases/download/smart-assistant-v1.36/smart-assistant-blind.apk",
-  "sha256": "abf939e5d3419e7633ba0db74937d9346bdcb23fd353c43bd2e63b6d612a34d1",
-  "size": 28233001,
-  "notes": "في 1.36 لا تقف المحادثة العادية أو المركبة إذا انتهت حصة بحث جوجل: يعيد الوسيط الطلب فورًا بلا أداة بحث ويرد عقل جيميناي مع إعلان صريح أن الرد بلا بحث ولا يخترع معلومة حالية أو رابطًا. حصة البحث مفرقة عن حصة النموذج وحد السرعة، ومدة قفل الفشل تطابق مدة الانتظار التي تصل التطبيق. يحتاج الإصلاح إعادة نشر الوسيط المحدث؛ لم تُختبر 1.36 على هاتف عماد بعد.",
-  "notesEn": "Version 1.36 keeps ordinary and voice chat working if Google Search quota ends: the proxy immediately retries without the search tool and Gemini replies with a clear no-search notice, without inventing current information or links. Search quota is distinguished from model quota and rate limits, and failure cooldown matches the retry wait sent to the app. This needs the updated proxy redeployed; 1.36 is not yet tested on Emad phone."
+  "versionCode": 38,
+  "versionName": "1.37",
+  "apkUrl": "https://github.com/madshban23-creator/ruya-tts-2026-/releases/download/smart-assistant-v1.37/smart-assistant-blind.apk",
+  "sha256": "c3c36f1db650766912f54f50329aebee489a39777cb724dd90bfb30aa6ac8a46",
+  "size": 28241193,
+  "notes": "في 1.37 إصلاح حلقة قراءة الكتاب: إن سُمع جزء أول من مقطع جيميناي ثم بلغ الجزء التالي حد السرعة المؤقت، لا يعاد الجزء المسموع ولا يبدأ المقطع من أوله، بل يكمل جيميناي لايف فورًا بصوت المحادثة الجزء غير المسموع وحده إن وُجدت موافقة لايف، وإن تعذر لايف انتظر التطبيق مهلة حد السرعة الحقيقية مرة واحدة ثم استأنف صوت الكتاب من الجزء نفسه. مهلة مثل 300 ثانية تُقرأ الآن بصورتيها، وإن انتهت حصة لايف حُفظ الموضع عند بداية الجزء غير المسموع. وأيضًا جملة غياب بحث جوجل لا تظهر في الرد العادي ولا تتكرر في كل رد، بل مرة واحدة في الجلسة عند سؤال حالي أو رابط فقط، مع بقاء منع اختراع معلومة حالية أو رابط. الوسيط المنشور يدعم قراءة الكتاب بلايف، وإصلاح جملة البحث في الوسيط مجهز في ملف إعادة نشر لإنستنج بينما يمنع التطبيق تكرارها فورًا؛ لم تُختبر 1.37 على هاتف عماد بعد.",
+  "notesEn": "Version 1.37 fixes the book-reading loop: if a first Gemini part was heard and the next part hits the temporary rate limit, the heard part is never replayed and the chunk never restarts; Gemini Live immediately continues with only the unheard remainder in the chat voice when Live consent exists, otherwise the app waits the real rate-limit delay once and resumes the book voice from that same remainder. A delay such as 300 seconds is now read in both forms, and if Live quota ends the position is saved at the unheard remainder. Also the Google Search unavailable sentence no longer appears in ordinary replies or repeats in every reply; it is said once per session only for a current-information or link question, while inventing current facts or links stays forbidden. The published proxy already supports Live book reading, and the proxy side of the search sentence fix is packaged for redeploy while the app stops the repetition immediately; 1.37 is not yet tested on Emad phone."
 }
