@@ -1,10 +1,10 @@
 {
   "app": "com.emad.smartassistant",
-  "versionCode": 60,
-  "versionName": "1.60",
-  "apkUrl": "https://github.com/madshban23-creator/ruya-tts-2026-/releases/download/smart-assistant-v1.60/smart-assistant-blind.apk",
-  "sha256": "e1066d2c5b655bac9b43e5e9fbc7abf7bb49c14292c3cb73a0d195e5f80dd75f",
+  "versionCode": 61,
+  "versionName": "1.61",
+  "apkUrl": "https://github.com/madshban23-creator/ruya-tts-2026-/releases/download/smart-assistant-v1.61/smart-assistant-blind.apk",
+  "sha256": "3951703a0317fc79b17df7c52b1e4d587f0670b46bfebb578962b13b5fb17a49",
   "size": 28335401,
-  "notes": "في 1.60 فحص تشخيص عماد 1.59 الذي أظهر رمز لايف من حسابه الشخصي فعلًا للنموذجين ثم قفل 1011 صُنف حصة. إعداد الرمز الشخصي مطابق لإعداد الوسيط في النموذج والصوت واللغة والبحث وVAD واستئناف الجلسة وضغط السياق وfieldMask وعمر الرمز. لكن 1011 وحده خطأ خادم عام لا يثبت الحصة، والتشخيص القديم لم يحفظ نوع سبب Google. الآن الحصة لا تُقال إلا بنص صريح من Google، وخطأ الإعداد أو المفتاح أو المنطقة أو النموذج يُصنف باسمه، والتشخيص الآمن يثبت المسار الشخصي أو الوسيط والنموذج واكتمال الإعداد ونوع السبب وحالة Google بلا مفتاح أو رمز أو نص سبب خام. لم تختبر 1.60 على هاتف عماد بعد، ولا وسيط جديد لها.",
-  "notesEn": "Version 1.60 audits Emad 1.59 diagnostic: Live tokens truly came from his personal route for both models, then close 1011 was classified as quota. Personal token setup matches the proxy setup. But 1011 alone is a generic server error and does not prove quota, and the old diagnostic did not record Google reason kind. Quota is now claimed only on explicit Google text; setup, key, location, or model errors are named as such, and safe diagnostics prove route, model, setup completion, reason kind, and Google status without secrets or raw reason text. Not yet tested on Emad phone; no new proxy."
+  "notes": "في 1.61 إصلاح تشخيص عماد 1.60: الحساب الشخصي محدد وحده ومفتاحه محفوظ، لكن لايف حُجبت محليًا بحظر كُتب في 1.59 حين كان قفل 1011 يُصنف حصة بلا إثبات. ترحيل مرة واحدة يمسح حظر لايف للشخصي والوسيط المكتوب قبل إصلاح التصنيف في 1.60 لأن سببه غير مثبت، وبعدها لا يُكتب حظر يومي إلا بحصة لايف صريحة من جوجل. وأيضًا جزء التحية الأول نجح ثم بلغ الثاني حد سرعة ستين ثانية فتوقفت التحية؛ الآن يُنتظر مهلة حد السرعة ويُعاد الجزء غير المسموع وحده مرة واحدة فتكمل التحية. لم تختبر 1.61 على هاتف عماد بعد، ولا وسيط جديد لها فلا يرسل شيء لإنستنج.",
+  "notesEn": "Version 1.61 fixes Emad 1.60 diagnostic: personal account alone selected with saved key, but Live was blocked locally by a block written in 1.59 when close 1011 was classified as quota without proof. A one-time migration clears personal and proxy Live blocks written before the 1.60 classification fix because their cause is unproven; afterwards a daily block is written only on explicit Google Live quota. Also the first greeting part succeeded then the second hit a 60-second rate limit and the greeting stopped; now it waits out the rate-limit delay and retries the unheard part once so the greeting completes. Not yet tested on Emad phone; no new proxy."
 }
