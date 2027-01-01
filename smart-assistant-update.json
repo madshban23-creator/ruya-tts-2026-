@@ -1,10 +1,10 @@
 {
   "app": "com.emad.smartassistant",
-  "versionCode": 61,
-  "versionName": "1.61",
-  "apkUrl": "https://github.com/madshban23-creator/ruya-tts-2026-/releases/download/smart-assistant-v1.61/smart-assistant-blind.apk",
-  "sha256": "3951703a0317fc79b17df7c52b1e4d587f0670b46bfebb578962b13b5fb17a49",
+  "versionCode": 62,
+  "versionName": "1.62",
+  "apkUrl": "https://github.com/madshban23-creator/ruya-tts-2026-/releases/download/smart-assistant-v1.62/smart-assistant-blind.apk",
+  "sha256": "e8ce226cbf0200ebf9396da8918dcc0f4f812c760d9c6ae9ad3e30eddab8c101",
   "size": 28335401,
-  "notes": "في 1.61 إصلاح تشخيص عماد 1.60: الحساب الشخصي محدد وحده ومفتاحه محفوظ، لكن لايف حُجبت محليًا بحظر كُتب في 1.59 حين كان قفل 1011 يُصنف حصة بلا إثبات. ترحيل مرة واحدة يمسح حظر لايف للشخصي والوسيط المكتوب قبل إصلاح التصنيف في 1.60 لأن سببه غير مثبت، وبعدها لا يُكتب حظر يومي إلا بحصة لايف صريحة من جوجل. وأيضًا جزء التحية الأول نجح ثم بلغ الثاني حد سرعة ستين ثانية فتوقفت التحية؛ الآن يُنتظر مهلة حد السرعة ويُعاد الجزء غير المسموع وحده مرة واحدة فتكمل التحية. لم تختبر 1.61 على هاتف عماد بعد، ولا وسيط جديد لها فلا يرسل شيء لإنستنج.",
-  "notesEn": "Version 1.61 fixes Emad 1.60 diagnostic: personal account alone selected with saved key, but Live was blocked locally by a block written in 1.59 when close 1011 was classified as quota without proof. A one-time migration clears personal and proxy Live blocks written before the 1.60 classification fix because their cause is unproven; afterwards a daily block is written only on explicit Google Live quota. Also the first greeting part succeeded then the second hit a 60-second rate limit and the greeting stopped; now it waits out the rate-limit delay and retries the unheard part once so the greeting completes. Not yet tested on Emad phone; no new proxy."
+  "notes": "في 1.62 إصلاح جذري لتشخيص عماد 1.61: ما زال start_blocked_cooldown gemini-live-quota رغم ترحيل مسح الحظر القديم، لأن منتجين بقيا يصنفان 429 وحده أو مجرد كلمة quota حصة يومية فيعيدان كتابة حظر v2 بعد الترحيل. الآن مفاتيح حارس لايف v3 جديدة تتجاهل حظر v2 كله للشخصي والوسيط، و429 في مصافحة لايف حد سرعة لا حصة يومية، وخطأ جيميناي لا ينتج حصة إلا بنص صريح. اختبار يحاكي حالة عماد بالضبط: شخصي وحده محدد ووسيط غير محدد وحظر v2 مستقبلي فلا حجب. لم تختبر 1.62 على هاتف عماد بعد، ولا وسيط جديد لها فلا يرسل شيء لإنستنج.",
+  "notesEn": "Version 1.62 root-fixes Emad 1.61 diagnostic: start_blocked_cooldown gemini-live-quota persisted despite the one-time clear, because producers still classified bare 429 or the mere word quota as daily quota and rewrote the v2 block after migration. Live guard now uses new v3 keys ignoring all v2 blocks for personal and proxy, handshake 429 is rate-limit not daily quota, and Gemini errors produce quota only on explicit text. A test simulates Emad exact case: personal only selected, proxy unselected, future v2 block, no blocking. Not yet tested on Emad phone; no new proxy."
 }
