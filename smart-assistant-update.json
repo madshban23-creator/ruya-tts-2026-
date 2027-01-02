@@ -1,10 +1,10 @@
 {
   "app": "com.emad.smartassistant",
-  "versionCode": 63,
-  "versionName": "1.63",
-  "apkUrl": "https://github.com/madshban23-creator/ruya-tts-2026-/releases/download/smart-assistant-v1.63/smart-assistant-blind.apk",
-  "sha256": "e9c35a42eb0da212de974022dbd9b45dfdaf0a22a55c5612d6c5da6d49a2b0c9",
-  "size": 28335401,
-  "notes": "في 1.63 إصلاح لتشخيص عماد 1.62: لايف محجوبة بحظر حصة صريحة للحساب الشخصي، وصوت جيميناي الشخصي نجح جزأين وكمل. عماد سيغير مفتاحه لحساب آخر، فحفظ مفتاح شخصي جديد أو حذف المفتاح يمسح فورًا حارس حصة لايف وحصة النموذج الأساسي ومهلة عدم التوفر ومهلة أصوات الحساب الشخصي وحده، حتى لا يحجب حظر الحساب السابق الحساب الجديد، دون مس حارس وسيط المطور. لم تختبر 1.63 على هاتف عماد بعد، ولا وسيط جديد لها فلا يرسل شيء لإنستنج.",
-  "notesEn": "Version 1.63 fixes Emad 1.62 diagnostic: Live was blocked by an explicit personal-account quota guard while personal Gemini voice succeeded in two parts. Saving a new personal key or deleting the key now immediately clears only the personal Live quota, primary-model quota, unavailable cooldown, and voice cooldown, so a previous account block cannot block a new account. The developer proxy guard is untouched. Not yet tested on Emad phone; no new proxy."
+  "versionCode": 64,
+  "versionName": "1.64",
+  "apkUrl": "https://github.com/madshban23-creator/ruya-tts-2026-/releases/download/smart-assistant-v1.64/smart-assistant-blind.apk",
+  "sha256": "2046a103430f60b2a100486de6b19daf5dd493924ebab0513997d9d5c2122951",
+  "size": 28339497,
+  "notes": "في 1.64 إصلاح كاميرا جيميناي لايف: موافقة المشاركة أثناء المكالمة في حوار داخل الصفحة نفسها بلا إنهاء المكالمة أو تدمير المعاينة، وتشغيل الكاميرا أثناء لايف يطلب الموافقة بدل التشغيل المحلي الصامت، وإعادة بدء الكاميرا عند توفر المعاينة وقبل المكالمة، ولا نص للنموذج قبل أول إطار، وسؤال الكاميرا بعد وصول إطارات، وإطار واحد في الثانية. أزرار مشاركة الشاشة والكاميرا ومشاركة الكاميرا في أول المحادثة بعد بدء المكالمة مباشرة. تشخيص متطور للكاميرا: إذن وموافقة ومشاركة واتجاه ومعاينة ونموذج لايف ومسار وإطارات ملتقطة ومرسلة ومرفوضة وفاشلة وأول إطار وآخر فشل، بلا محتوى أو أسرار. لم تختبر على هاتف عماد بعد، ولا وسيط جديد فلا يرسل شيء لإنستنج.",
+  "notesEn": "Version 1.64 fixes Gemini Live camera: in-call consent dialog without ending the call, camera start during Live requests consent instead of silent local-only start, camera restart when preview becomes available and before the call, no model text before the first frame, camera question after frames arrive, one frame per second. Screen-share and camera buttons moved to the top of the chat page. Advanced camera diagnostics without content or secrets. Not yet tested on Emad phone; no new proxy."
 }
