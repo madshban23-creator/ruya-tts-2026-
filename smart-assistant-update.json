@@ -1,10 +1,10 @@
 {
   "app": "com.emad.smartassistant",
-  "versionCode": 64,
-  "versionName": "1.64",
-  "apkUrl": "https://github.com/madshban23-creator/ruya-tts-2026-/releases/download/smart-assistant-v1.64/smart-assistant-blind.apk",
-  "sha256": "2046a103430f60b2a100486de6b19daf5dd493924ebab0513997d9d5c2122951",
+  "versionCode": 65,
+  "versionName": "1.65",
+  "apkUrl": "https://github.com/madshban23-creator/ruya-tts-2026-/releases/download/smart-assistant-v1.65/smart-assistant-blind.apk",
+  "sha256": "33607715e26e46ac067ab4a78c42948275d2a6085ebf6c1e756b44be5d12a487",
   "size": 28339497,
-  "notes": "في 1.64 إصلاح كاميرا جيميناي لايف: موافقة المشاركة أثناء المكالمة في حوار داخل الصفحة نفسها بلا إنهاء المكالمة أو تدمير المعاينة، وتشغيل الكاميرا أثناء لايف يطلب الموافقة بدل التشغيل المحلي الصامت، وإعادة بدء الكاميرا عند توفر المعاينة وقبل المكالمة، ولا نص للنموذج قبل أول إطار، وسؤال الكاميرا بعد وصول إطارات، وإطار واحد في الثانية. أزرار مشاركة الشاشة والكاميرا ومشاركة الكاميرا في أول المحادثة بعد بدء المكالمة مباشرة. تشخيص متطور للكاميرا: إذن وموافقة ومشاركة واتجاه ومعاينة ونموذج لايف ومسار وإطارات ملتقطة ومرسلة ومرفوضة وفاشلة وأول إطار وآخر فشل، بلا محتوى أو أسرار. لم تختبر على هاتف عماد بعد، ولا وسيط جديد فلا يرسل شيء لإنستنج.",
-  "notesEn": "Version 1.64 fixes Gemini Live camera: in-call consent dialog without ending the call, camera start during Live requests consent instead of silent local-only start, camera restart when preview becomes available and before the call, no model text before the first frame, camera question after frames arrive, one frame per second. Screen-share and camera buttons moved to the top of the chat page. Advanced camera diagnostics without content or secrets. Not yet tested on Emad phone; no new proxy."
+  "notes": "في 1.65 قراءة كتاب طبيعية: تعليمات لايف في الحساب الشخصي والوسيط وأمر كل مقطع لم تعد حرفية، علامات الترقيم وقفات ونبرة فقط ولا تنطق أسماءها إلا إن اختار المستخدم سماع أسمائها، والأرقام قيم طبيعية كاملة لا رقمًا رقمًا إلا رمزًا أو هاتفًا أو معرفًا طويلًا. دمج المقاطع الصغيرة جدًا بالتالي أو السابق حتى لا تقرأ وحدها وتتقطع. لم تختبر على هاتف عماد بعد. وسيط 1.65 جديد لإنستنج لتعليمة الوسيط الطبيعية.",
+  "notesEn": "Version 1.65 natural book reading: Live instructions no longer literal; punctuation is pauses only unless user chose punctuation names; numbers are natural whole values not digit by digit except codes, phones or long identifiers. Tiny chunks merged to avoid fragmentation. Not yet tested on Emad phone. New 1.65 proxy for the natural instruction."
 }
