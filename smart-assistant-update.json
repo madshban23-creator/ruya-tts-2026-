@@ -1,10 +1,10 @@
 {
   "app": "com.emad.smartassistant",
-  "versionCode": 65,
-  "versionName": "1.65",
-  "apkUrl": "https://github.com/madshban23-creator/ruya-tts-2026-/releases/download/smart-assistant-v1.65/smart-assistant-blind.apk",
-  "sha256": "33607715e26e46ac067ab4a78c42948275d2a6085ebf6c1e756b44be5d12a487",
+  "versionCode": 66,
+  "versionName": "1.66",
+  "apkUrl": "https://github.com/madshban23-creator/ruya-tts-2026-/releases/download/smart-assistant-v1.66/smart-assistant-blind.apk",
+  "sha256": "9f9216398e035650851eeb0d94549131a1ae1b465047f8b7d8f18f0355bdd803",
   "size": 28339497,
-  "notes": "في 1.65 قراءة كتاب طبيعية: تعليمات لايف في الحساب الشخصي والوسيط وأمر كل مقطع لم تعد حرفية، علامات الترقيم وقفات ونبرة فقط ولا تنطق أسماءها إلا إن اختار المستخدم سماع أسمائها، والأرقام قيم طبيعية كاملة لا رقمًا رقمًا إلا رمزًا أو هاتفًا أو معرفًا طويلًا. دمج المقاطع الصغيرة جدًا بالتالي أو السابق حتى لا تقرأ وحدها وتتقطع. لم تختبر على هاتف عماد بعد. وسيط 1.65 جديد لإنستنج لتعليمة الوسيط الطبيعية.",
-  "notesEn": "Version 1.65 natural book reading: Live instructions no longer literal; punctuation is pauses only unless user chose punctuation names; numbers are natural whole values not digit by digit except codes, phones or long identifiers. Tiny chunks merged to avoid fragmentation. Not yet tested on Emad phone. New 1.65 proxy for the natural instruction."
+  "notes": "في 1.66 ترتيب مكتبة الكتب: الكتب مرتبة جنب بعضها مختصرة تحت عنوان كتب المكتبة، زر واحد لكل كتاب، وإدارة المكتبة والنسخ الاحتياطي بعدها. ضغط الكتاب يفتح صفحة كتاب في المكتبة وحده: قراءة هذا الكتاب قراءة مستمرة من موضعي، وقراءة هذا الكتاب بالسحب بيدي من موضعي، وطريقة اختيار القراءة لهذا الكتاب، وعلامات هذا الكتاب المرجعية، ومشاركة الكتاب، وحذف الكتاب بتأكيد وإلغاء أولًا، والرجوع للصفحة السابقة أخيرًا. مشاركة الكتاب تفتح قائمة مشاركة أندرويد العامة بملف الكتاب نفسه لكل التطبيقات ومنها المساعد الذكي للمكفوفين وواتساب وتيليجرام وغيرها، ولا يُرسل شيء وحده. المكتبة تحفظ نص الكتاب المستخرج فيصل ملفًا نصيًا باسم الكتاب لا ملف بي دي إف أو وورد الأصلي. قراءة الكتاب الناجحة في 1.65 لم تُمس. لم تختبر 1.66 على هاتف عماد بعد. لا وسيط جديد لها فلا يرسل شيء لإنستنج.",
+  "notesEn": "Version 1.66 organizes the book library: books are compact and adjacent under Book library, one button per book, with library management and backup after them. Pressing a book opens its own page: continuous reading, swipe reading, reading-method choice, bookmarks, share book, delete with cancel-first confirmation, and back last. Share book opens Android's general share sheet with the book file for all apps, including Smart Assistant itself, WhatsApp, Telegram and others; nothing is sent automatically. The library stores extracted book text, so it arrives as a text file named for the book, not the original PDF or Word file. Successful 1.65 reading was not touched. Not yet tested on Emad's phone. No new proxy."
 }
