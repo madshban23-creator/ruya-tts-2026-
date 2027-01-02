@@ -1,10 +1,10 @@
 {
   "app": "com.emad.smartassistant",
-  "versionCode": 62,
-  "versionName": "1.62",
-  "apkUrl": "https://github.com/madshban23-creator/ruya-tts-2026-/releases/download/smart-assistant-v1.62/smart-assistant-blind.apk",
-  "sha256": "e8ce226cbf0200ebf9396da8918dcc0f4f812c760d9c6ae9ad3e30eddab8c101",
+  "versionCode": 63,
+  "versionName": "1.63",
+  "apkUrl": "https://github.com/madshban23-creator/ruya-tts-2026-/releases/download/smart-assistant-v1.63/smart-assistant-blind.apk",
+  "sha256": "e9c35a42eb0da212de974022dbd9b45dfdaf0a22a55c5612d6c5da6d49a2b0c9",
   "size": 28335401,
-  "notes": "في 1.62 إصلاح جذري لتشخيص عماد 1.61: ما زال start_blocked_cooldown gemini-live-quota رغم ترحيل مسح الحظر القديم، لأن منتجين بقيا يصنفان 429 وحده أو مجرد كلمة quota حصة يومية فيعيدان كتابة حظر v2 بعد الترحيل. الآن مفاتيح حارس لايف v3 جديدة تتجاهل حظر v2 كله للشخصي والوسيط، و429 في مصافحة لايف حد سرعة لا حصة يومية، وخطأ جيميناي لا ينتج حصة إلا بنص صريح. اختبار يحاكي حالة عماد بالضبط: شخصي وحده محدد ووسيط غير محدد وحظر v2 مستقبلي فلا حجب. لم تختبر 1.62 على هاتف عماد بعد، ولا وسيط جديد لها فلا يرسل شيء لإنستنج.",
-  "notesEn": "Version 1.62 root-fixes Emad 1.61 diagnostic: start_blocked_cooldown gemini-live-quota persisted despite the one-time clear, because producers still classified bare 429 or the mere word quota as daily quota and rewrote the v2 block after migration. Live guard now uses new v3 keys ignoring all v2 blocks for personal and proxy, handshake 429 is rate-limit not daily quota, and Gemini errors produce quota only on explicit text. A test simulates Emad exact case: personal only selected, proxy unselected, future v2 block, no blocking. Not yet tested on Emad phone; no new proxy."
+  "notes": "في 1.63 إصلاح لتشخيص عماد 1.62: لايف محجوبة بحظر حصة صريحة للحساب الشخصي، وصوت جيميناي الشخصي نجح جزأين وكمل. عماد سيغير مفتاحه لحساب آخر، فحفظ مفتاح شخصي جديد أو حذف المفتاح يمسح فورًا حارس حصة لايف وحصة النموذج الأساسي ومهلة عدم التوفر ومهلة أصوات الحساب الشخصي وحده، حتى لا يحجب حظر الحساب السابق الحساب الجديد، دون مس حارس وسيط المطور. لم تختبر 1.63 على هاتف عماد بعد، ولا وسيط جديد لها فلا يرسل شيء لإنستنج.",
+  "notesEn": "Version 1.63 fixes Emad 1.62 diagnostic: Live was blocked by an explicit personal-account quota guard while personal Gemini voice succeeded in two parts. Saving a new personal key or deleting the key now immediately clears only the personal Live quota, primary-model quota, unavailable cooldown, and voice cooldown, so a previous account block cannot block a new account. The developer proxy guard is untouched. Not yet tested on Emad phone; no new proxy."
 }
